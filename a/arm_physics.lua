@@ -1,6 +1,3 @@
-
-animations.model.armpos:play()
-
 local body = models.model.root.midpoint.Body
 
 --==============================================================================
