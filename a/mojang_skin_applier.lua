@@ -1,0 +1,2 @@
+
+models.model:setPrimaryTexture("SKIN")
